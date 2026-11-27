@@ -54,8 +54,8 @@
 ###
 
 <div align="left">
-  <a href="mailto:roberto.saliola96@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=flat" height="35" alt="gmail logo"  />
+  <a href="mailto:me@robertosaliola.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" height="35" alt="email logo"  />
   </a>
   <a href="https://www.linkedin.com/in/roberto-saliola-340077224/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat" height="35" alt="linkedin logo"  />
